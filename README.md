@@ -1,47 +1,76 @@
-##🚀 CodeToCareer##
+🚀 CodeToCareer
 
-My journey from learning C++ fundamentals to becoming internship-ready.
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+%7C+Building+%7C+Improving;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Consistency+over+Perfection." alt="Typing animation" />Building skills today. Creating opportunities tomorrow.
 
-Welcome to CodeToCareer! This repository documents my consistent coding journey, problem-solving practice, Data Structures & Algorithms preparation, and C++ projects.
+""GitHub" (https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github)" (https://github.com/shiva-sinha1610)
+""Language" (https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)" (https://isocpp.org/)
+""Focus" (https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" (#-learning-roadmap)
 
-##🎯 Goals##
+</div>---
 
-- Strengthen C++ programming fundamentals
-- Master Data Structures and Algorithms
-- Improve problem-solving skills
-- Practice coding consistently
-- Build real-world projects
-- Prepare for software development internships
+👨‍💻 About This Repository
 
-##📚 Learning Roadmap##
+Welcome to CodeToCareer — my personal coding journey.
 
-Section| Topics
-C++ Fundamentals| Basics, Functions, OOP
-Pointers| Pointer arithmetic, Dynamic Memory
-DSA| Arrays, Strings, Linked Lists, Trees, Graphs
-Problem Solving| Coding challenges and practice
-Projects| C++ mini and major projects
+This repository documents my progress as I strengthen my C++ fundamentals, learn Data Structures and Algorithms, improve problem-solving skills, and build practical projects.
 
-##📂 Repository Structure##
+I believe in learning by doing, writing code independently, understanding concepts deeply, and staying consistent.
+
+🎯 My Goals
+
+- Strengthen C++ programming fundamentals.
+- Master Data Structures and Algorithms.
+- Improve independent problem-solving ability.
+- Practice coding consistently.
+- Build meaningful projects.
+- Prepare for software development internships.
+
+🛠️ Tech Stack
+
+<div align="center"><img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="C++, Git, GitHub and VS Code" /></div>📚 Learning Roadmap
+
+Stage| Topics| Status
+01| C++ Fundamentals| Learning
+02| Pointers & Dynamic Memory| In Progress
+03| Arrays & Strings| Upcoming
+04| Searching & Sorting| Upcoming
+05| Linked Lists, Stacks & Queues| Upcoming
+06| Trees & Graphs| Upcoming
+07| Advanced DSA & Problem Solving| Upcoming
+08| Projects & Interview Preparation| Upcoming
+
+📂 Repository Structure
 
 CodeToCareer/
+│
 ├── Pointers/
-├── README.md
-└── .gitignore
+│   └── dynamic_array_sum.cpp
+│
+├── .gitignore
+└── README.md
 
-📈 My Progress
+More folders and projects will be added as I progress.
 
-- [x] Day 01 – Dynamic Array Sum Using Pointers
-- [ ] Day 02 – Array Reversal Using Pointers
-- [ ] More coding challenges coming soon!
+🧩 Coding Progress
 
-💡 My Philosophy
+Day| Challenge| Concepts
+Day 01| Dynamic Array Sum Using Pointers| Pointers, "new", "delete[]", Pointer Arithmetic
+Day 02| Coming Soon| —
 
-Consistency over perfection. Learn, practice, build, and improve every day.
+📊 GitHub Statistics
+
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" /><img src="https://streak-stats.demolab.com?user=shiva-sinha1610&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></div>💡 My Philosophy
+
+«Small progress every day leads to remarkable results.»
+
+I am not trying to become perfect in one day. I am trying to become better with every commit, every problem, and every project.
 
 ---
 
-Language: C++
-Focus: DSA | Problem Solving | Software Development
+<div align="center">⚡ LEARN. CODE. BUILD. REPEAT.
 
-⭐ Follow my journey as I work towards becoming internship-ready!
+One commit at a time. One step closer to the goal.
+
+⭐ Thanks for visiting CodeToCareer!
+
+</div>
