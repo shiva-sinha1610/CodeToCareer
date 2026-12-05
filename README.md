@@ -1,17 +1,10 @@
 🚀 CodeToCareer
 
-<div align="center">
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+%7C+Building+%7C+Improving;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Consistency+over+Perfection." alt="Typing SVG" />Building skills today. Creating opportunities tomorrow.
 
-[![GitHub](https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github)](https://github.com/shiva-sinha1610)
-
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
-
-[![DSA](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)](#-learning-roadmap)
-
-</div>
 ""GitHub" (https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github)" (https://github.com/shiva-sinha1610)
-""Language" (https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)" (https://isocpp.org/)
-""Focus" (https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" (#-learning-roadmap)
+""C++" (https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)" (https://isocpp.org/)
+""DSA" (https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" (#-learning-roadmap)
 
 </div>---
 
@@ -34,7 +27,7 @@ I believe in learning by doing, writing code independently, understanding concep
 
 🛠️ Tech Stack
 
-<div align="center"><img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="C++, Git, GitHub and VS Code" /></div>📚 Learning Roadmap
+<div align="center"><img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="Tech Stack" /></div>📚 Learning Roadmap
 
 Stage| Topics| Status
 01| C++ Fundamentals| Learning
@@ -51,22 +44,21 @@ Stage| Topics| Status
 CodeToCareer/
 │
 ├── Pointers/
-│   └── dynamic_array_sum.cpp
+│   ├── dynamic_array_sum.cpp
+│   └── README.md
 │
 ├── .gitignore
 └── README.md
 
-More folders and projects will be added as I progress.
-
 🧩 Coding Progress
 
 Day| Challenge| Concepts
-Day 01| Dynamic Array Sum Using Pointers| Pointers, "new", "delete[]", Pointer Arithmetic
-Day 02| Coming Soon| —
+Day 01| Dynamic Array Sum Using Pointers| Pointers, Dynamic Memory, Pointer Arithmetic
+Day 02| Array Reversal Using Pointers| Upcoming
 
 📊 GitHub Statistics
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" /><img src="https://streak-stats.demolab.com?user=shiva-sinha1610&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></div>💡 My Philosophy
+<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /><img width="70%" src="https://streak-stats.demolab.com?user=shiva-sinha1610&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></div>💡 My Philosophy
 
 «Small progress every day leads to remarkable results.»
 
