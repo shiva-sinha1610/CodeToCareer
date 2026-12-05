@@ -1,10 +1,10 @@
-🚀 CodeToCareer
+##🚀 CodeToCareer
 
 My journey from learning C++ fundamentals to becoming internship-ready.
 
 Welcome to CodeToCareer! This repository documents my consistent coding journey, problem-solving practice, Data Structures & Algorithms preparation, and C++ projects.
 
-🎯 Goals
+##🎯 Goals
 
 - Strengthen C++ programming fundamentals
 - Master Data Structures and Algorithms
@@ -13,7 +13,7 @@ Welcome to CodeToCareer! This repository documents my consistent coding journey,
 - Build real-world projects
 - Prepare for software development internships
 
-📚 Learning Roadmap
+##📚 Learning Roadmap
 
 Section| Topics
 C++ Fundamentals| Basics, Functions, OOP
@@ -22,7 +22,7 @@ DSA| Arrays, Strings, Linked Lists, Trees, Graphs
 Problem Solving| Coding challenges and practice
 Projects| C++ mini and major projects
 
-📂 Repository Structure
+##📂 Repository Structure
 
 CodeToCareer/
 ├── Pointers/
