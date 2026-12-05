@@ -2,11 +2,13 @@
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+%7C+Building+%7C+Improving;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Consistency+over+Perfection." alt="Typing SVG" />Building skills today. Creating opportunities tomorrow.
 
-""GitHub" (https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github)" (https://github.com/shiva-sinha1610)
-""C++" (https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)" (https://isocpp.org/)
-""DSA" (https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" (#-learning-roadmap)
+<div align="center">
+<a href="https://github.com/shiva-sinha1610"><img src="https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus" /></a>
+<a href="#-learning-roadmap"><img src="https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge" /></a>
+</div>
 
-</div>---
+
 
 👨‍💻 About This Repository
 
