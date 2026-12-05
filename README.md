@@ -60,7 +60,10 @@ Day 02| Array Reversal Using Pointers| Upcoming
 
 📊 GitHub Statistics
 
-<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /><img width="70%" src="https://streak-stats.demolab.com?user=shiva-sinha1610&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></div>💡 My Philosophy
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" />
+</p> /></div>💡 My Philosophy
 
 «Small progress every day leads to remarkable results.»
 
