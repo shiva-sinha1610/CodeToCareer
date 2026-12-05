@@ -58,12 +58,16 @@ Day| Challenge| Concepts
 Day 01| Dynamic Array Sum Using Pointers| Pointers, Dynamic Memory, Pointer Arithmetic
 Day 02| Array Reversal Using Pointers| Upcoming
 
-📊 GitHub Statistics
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" />
-</p> /></div>💡 My Philosophy
+  <img src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+
+ ## </div>💡 My Philosophy
 
 «Small progress every day leads to remarkable results.»
 
