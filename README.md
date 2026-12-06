@@ -1,2 +1,77 @@
-# CodeToCareer
-A journey of consistent coding, mastering c++, solving DSA problems and building real-world projects.
+🚀 CodeToCareer
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+%7C+Building+%7C+Improving;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Consistency+over+Perfection." alt="Typing SVG" />Building skills today. Creating opportunities tomorrow.
+
+<div align="center">
+<a href="https://github.com/shiva-sinha1610"><img src="https://img.shields.io/badge/GitHub-shiva--sinha1610-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus" /></a>
+<a href="#-learning-roadmap"><img src="https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge" /></a>
+</div>
+
+
+
+👨‍💻 About This Repository
+
+Welcome to CodeToCareer — my personal coding journey.
+
+This repository documents my progress as I strengthen my C++ fundamentals, learn Data Structures and Algorithms, improve problem-solving skills, and build practical projects.
+
+I believe in learning by doing, writing code independently, understanding concepts deeply, and staying consistent.
+
+🎯 My Goals
+
+- Strengthen C++ programming fundamentals.
+- Master Data Structures and Algorithms.
+- Improve independent problem-solving ability.
+- Practice coding consistently.
+- Build meaningful projects.
+- Prepare for software development internships.
+
+🛠️ Tech Stack
+
+<div align="center"><img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="Tech Stack" /></div>📚 Learning Roadmap
+
+Stage| Topics| Status
+01| C++ Fundamentals| Learning
+02| Pointers & Dynamic Memory| In Progress
+03| Arrays & Strings| Upcoming
+04| Searching & Sorting| Upcoming
+05| Linked Lists, Stacks & Queues| Upcoming
+06| Trees & Graphs| Upcoming
+07| Advanced DSA & Problem Solving| Upcoming
+08| Projects & Interview Preparation| Upcoming
+
+📂 Repository Structure
+
+CodeToCareer/
+│
+├── Pointers/
+│   ├── dynamic_array_sum.cpp
+│   └── README.md
+│
+├── .gitignore
+└── README.md
+
+🧩 Coding Progress
+
+Day| Challenge| Concepts
+Day 01| Dynamic Array Sum Using Pointers| Pointers, Dynamic Memory, Pointer Arithmetic
+Day 02| Array Reversal Using Pointers| Upcoming
+
+
+
+ ## </div>💡 My Philosophy
+
+«Small progress every day leads to remarkable results.»
+
+I am not trying to become perfect in one day. I am trying to become better with every commit, every problem, and every project.
+
+---
+
+<div align="center">⚡ LEARN. CODE. BUILD. REPEAT.
+
+One commit at a time. One step closer to the goal.
+
+⭐ Thanks for visiting CodeToCareer!
+
+</div>
