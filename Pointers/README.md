@@ -1,30 +1,25 @@
-# Pointers - C++
+# Pointers – C++
 
-## Day 01: Dynamic Array Sum Using Pointers
+## Day 01: Dynamic Array Sum
 
-### Problem
-Calculate the sum of n integers stored in a dynamically allocated array.
+**Problem:** Calculate the sum of n elements using dynamic memory.
 
-### Concepts Learned
+**Concepts Used:**
 - Pointers
 - Dynamic Memory Allocation
-- new and delete[]
 - Pointer Arithmetic
 
-### Approach
-1. Take n as input.
-2. Allocate an array using new.
-3. Read elements.
-4. Calculate sum using *(arr + i).
-5. Free memory using delete[].
+**Time Complexity:** O(n)
 
-### Sample Input
-5
-10 20 30 40 50
+---
 
-### Sample Output
-Sum = 150
+## Day 02: Update Array Using Function
 
-### Complexity
-- Time: O(n)
-- Auxiliary Space: O(1)
+**Problem:** Update a specific array element using a pointer-based function.
+
+**Concepts Used:**
+- Pointers as Function Arguments
+- Pointer Arithmetic
+- Dynamic Memory Allocation
+
+**Time Complexity:** O(n)
