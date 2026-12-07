@@ -25,8 +25,6 @@ using namespace std;
     cin >> index;
     cout<<"Enter the new value:";
     cin >> newValue;
-     
-
         updateArray(arr, n, index, newValue); 
         delete[] arr;
 return 0;
