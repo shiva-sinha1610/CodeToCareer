@@ -1,11 +1,11 @@
 # Pointers – C++
 
-## Day 01: Dynamic Array Sum
+## Day 01: Dynamic Array Sum 
 
-**Problem:** Calculate the sum of n elements using dynamic memory.
+**Problem:** Calculate the sum of n elements using dynamic memory. 
 
 **Concepts Used:**
-- Pointers
+- Pointers 
 - Dynamic Memory Allocation
 - Pointer Arithmetic
 
