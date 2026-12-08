@@ -1,13 +1,13 @@
 #include <iostream>
 using namespace std;
-int findSmallest(int *arr, int n) {
-    int smallest = *arr;
+int findLargest(int *arr, int n) {
+    int largest = *arr;
     for (int i = 1; i < n; i++) {
-        if (*(arr + i) < smallest) {
-            smallest = *(arr + i);
+        if (*(arr + i) > largest) {
+            largest = *(arr + i);
         }
     }
-    return smallest;
+    return largest;
 }  
 
 int main() {
@@ -20,8 +20,8 @@ cout<<"enter the element :";
     for (int i = 0; i < n; i++) {
         cin >> arr[i];
     }
-    int smallest = findSmallest(arr, n);
-    cout << "The smallest element is: " << smallest << endl;
+    int largest = findLargest(arr, n);
+    cout << "The largest element is: " << largest << endl;
     delete[] arr;
     return 0;
 }
