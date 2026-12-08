@@ -75,3 +75,14 @@ One commit at a time. One step closer to the goal.
 ⭐ Thanks for visiting CodeToCareer!
 
 </div>
+
+
+## My Learning Progress
+
+- C++ Fundamentals
+- Pointers and Dynamic Memory
+- Array Manipulation
+- Problem Solving
+- Git and GitHub Workflow
+
+More projects and learning updates coming soon!
