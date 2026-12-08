@@ -5,7 +5,7 @@
 **Problem:** Calculate the sum of n elements using dynamic memory. 
 
 **Concepts Used:**
-- Pointers
+- Pointers 
 - Dynamic Memory Allocation
 - Pointer Arithmetic
 
