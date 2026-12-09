@@ -4,7 +4,7 @@ using namespace std;
 int findSecondLargest(int *arr, int n) {
     int largest = INT_MIN; 
     int secondLargest = INT_MIN; 
-
+    bool found = false;
     for (int i = 0; i < n; i++) {
         if (*(arr + i) > largest) {
             secondLargest = largest;
@@ -23,13 +23,13 @@ int main() {
     int n;
     cout<<"Enter the number of element:";
     cin >> n;
-
+bool found = false;
     int *arr = new int[n];
 cout<<"enter the element :";
     for (int i = 0; i < n; i++) {
         cin >> arr[i];
     }
-        bool found = false;
+
     int secondLargest = findSecondLargest(arr, n);
      if (!found) {
         cout << "No second largest element found." << endl;
