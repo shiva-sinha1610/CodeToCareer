@@ -32,7 +32,7 @@ cout<<"enter the element :";
 
     int secondLargest = findSecondLargest(arr, n);
      if (!found) {
-        cout << "No second largest element found." << endl;
+        cout << "No second largest element found." << endl; 
     }
     else {
         cout << "The second largest element is: " << secondLargest << endl;
