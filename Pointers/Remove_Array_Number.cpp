@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-int duplicatenumber(int*arr,int n,int remove)
+int removeNumber(int*arr,int n,int remove)
 {
     int k=0;
     for(int i=0;i<n;i++)
@@ -26,8 +26,8 @@ int main()
     }
     cout<<"enter the value to remove:";
     cin>>remove;
-    int new_size=duplicatenumber(arr,n,remove); //new_size = k , function returns new size i.e. k
-    cout<<"array after removing duplicates:"<<endl;
+    int new_size=removeNumber(arr,n,remove); //new_size = k , function returns new size i.e. k
+    cout<<"array after removing the specified number:"<<endl;
     for(int i=0;i<new_size;i++)
     {
         cout<<arr[i]<<" ";
