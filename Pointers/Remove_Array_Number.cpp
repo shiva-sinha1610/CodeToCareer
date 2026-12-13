@@ -4,7 +4,7 @@ int removeNumber(int*arr,int n,int remove)
 {
     int k=0;
     for(int i=0;i<n;i++)
-    {
+    { 
         if(*(arr+i)!=remove)
         {
             *(arr+k)=*(arr+i);
