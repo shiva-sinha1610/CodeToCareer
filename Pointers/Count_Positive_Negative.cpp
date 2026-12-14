@@ -11,7 +11,7 @@ void CountPositiveNegative(int *arr, int n)
             positiveCount++;
         else if(*(arr + i) < 0)
             negativeCount++;
-    }
+    } 
 
     cout << "Positive numbers count: " << positiveCount << endl;
     cout << "Negative numbers count: " << negativeCount << endl;
