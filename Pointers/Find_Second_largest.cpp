@@ -7,7 +7,7 @@ int findSecondLargest(int *arr, int n) {
     bool found = false;
     for (int i = 0; i < n; i++) {
         if (*(arr + i) > largest) {
-            secondLargest = largest;
+            secondLargest = largest; 
             largest = *(arr + i);
         } 
         if (*(arr + i) > secondLargest && *(arr + i) < largest) {
