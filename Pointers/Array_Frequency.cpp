@@ -3,7 +3,7 @@ using namespace std;
 void countFrequency(int *arr, int n)
 {
     for(int i = 0; i < n; i++)
-    {
+    { 
         bool alreadyCounted = false;
 
         for(int j = 0; j < i; j++)
