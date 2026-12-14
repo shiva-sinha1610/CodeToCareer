@@ -8,7 +8,7 @@ int *returnPointer(int *arr, int n)
         if(*(arr + i) > *maximum)
             maximum = (arr + i);
     }
-    return maximum;
+    return maximum; 
 }
 int main()
 {
