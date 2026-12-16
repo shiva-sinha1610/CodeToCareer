@@ -33,7 +33,7 @@ I believe in learning by doing, writing code independently, understanding concep
 
 Stage| Topics| Status
 01| C++ Fundamentals| Learning
-02| Pointers & Dynamic Memory| In Progress
+02| Pointers & Dynamic Memory| in folder
 03| Arrays & Strings| Upcoming
 04| Searching & Sorting| Upcoming
 05| Linked Lists, Stacks & Queues| Upcoming
