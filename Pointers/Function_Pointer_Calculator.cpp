@@ -7,7 +7,7 @@ int add(int a, int b)
 
 int (*ptr_add)(int, int) = add;
 int substraction(int a, int b)
-{
+{ 
     return a - b;
 }
 
