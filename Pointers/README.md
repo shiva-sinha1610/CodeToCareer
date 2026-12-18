@@ -1,18 +1,12 @@
-
-
-\<div align="center">
+&#x20;\<div align="center">
 
 # 🌈 CODE TO CAREER 🚀
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=My+C%2B%2B+Learning+Journey+%F0%9F%92%BB;Learning+Arrays+%26+Pointers+%F0%9F%94%A5;One+Day+At+A+Time+%F0%9F%9A%80;Consistency+Over+Perfection+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=My+C%2B%2B+Learning+Journey+%F0%9F%92%BB;Learning+Arrays+%26+Pointers+%F0%9F%94%A5;One+Day+At+A+Time+%F0%9F%9A%80;Consistency+Over+Perfection+%E2%9C%A8)" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=My+C%2B%2B+Learning+Journey;Learning+Arrays+%26+Pointers;One+Day+At+A+Time;Consistency+Over+Perfection](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=My+C%2B%2B+Learning+Journey;Learning+Arrays+%26+Pointers;One+Day+At+A+Time;Consistency+Over+Perfection)" alt="Typing SVG" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&height=3)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&height=3)" />
 
 **14 Days of Coding | C++ | Arrays | Pointers | Problem Solving**
-
-
-\
-
 
 \</div>
 
@@ -56,7 +50,8 @@ I believe in learning by doing — writing code every day, solving problems, and
 
 \</details>
 
-\<details> \<summary>\<b>🚀 Day 11 – Day 14 | Functions & Logical Problems\</b>\</summary>
+\<details>
+\<summary>\<b>🚀 Day 11 – Day 14 | Functions & Logical Problems\</b>\</summary>
 
 | Day | Problem                           | Solution                                     |
 | :-: | --------------------------------- | -------------------------------------------- |
@@ -94,9 +89,7 @@ I believe in learning by doing — writing code every day, solving problems, and
 
 ### 🔥 14 Days Completed
 
-\<img src="[https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge&logo=github](https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge\&logo=github)"/>
-
-`Day 01` 🟢 ━━━━━━━━━━ `Day 14`
+\<img src="[https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge&logo=github](https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge\&logo=github)" />
 
 **Small steps every day lead to big achievements!**
 
@@ -123,6 +116,6 @@ I believe in learning by doing — writing code every day, solving problems, and
 
 **Learn. Code. Debug. Repeat.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=footer)" />
 
 \</div>
