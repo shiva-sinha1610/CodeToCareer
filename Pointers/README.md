@@ -1,190 +1,128 @@
 
 
+\<div align="center">
+
+# 🌈 CODE TO CAREER 🚀
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=My+C%2B%2B+Learning+Journey+%F0%9F%92%BB;Learning+Arrays+%26+Pointers+%F0%9F%94%A5;One+Day+At+A+Time+%F0%9F%9A%80;Consistency+Over+Perfection+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=My+C%2B%2B+Learning+Journey+%F0%9F%92%BB;Learning+Arrays+%26+Pointers+%F0%9F%94%A5;One+Day+At+A+Time+%F0%9F%9A%80;Consistency+Over+Perfection+%E2%9C%A8)" alt="Typing SVG" />
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&height=3)"/>
+
+**14 Days of Coding | C++ | Arrays | Pointers | Problem Solving**
 
 
-# **⚡ C++ POINTERS MASTERY
+\
 
-🚀 CodeToCareer | Daily Coding Challenge
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Pointers-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Progress-09%20Days-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" />
-</p>---
-
-## **💡 About This Repository
-
-Welcome to my C++ Pointer Practice Repository!
-
-This repository documents my daily coding journey to master pointers and strengthen my understanding of memory management, pointer arithmetic, dynamic arrays, and function-based programming.
-
-Each challenge focuses on building strong programming fundamentals through practical implementation and problem-solving.
-
-My goal: Become a better programmer, one problem at a time.
+\</div>
 
 ---
 
-## **📌 Learning Roadmap
+## 💡 About This Repository
 
-Day| Challenge| Core Concepts
-01| Dynamic Array Sum| Pointers, Dynamic Memory
-02| Update Array Using Function| Pointer Arguments, Functions
-03| Swap Two Numbers| Pointers, Dereferencing
-04| Find Largest Element| Pointer Traversal
-05| Find Smallest Element| Pointer Arithmetic
-06| Find Second Largest| Array Traversal, Conditions
-07| Reverse Array Using Pointers| Swapping, Pointers
-08| Remove Array Element| Array Manipulation
-09| Pointer Array Update| Dynamic Memory, Functions
+Welcome to my **Code to Career** journey!
+
+This repository documents my daily progress in learning C++ programming, improving logical thinking, and building strong programming fundamentals.
+
+I believe in learning by doing — writing code every day, solving problems, and improving step by step.
+
+🎯 **My Goal:** Become a better programmer, strengthen my DSA fundamentals, and prepare for future software development opportunities.
 
 ---
 
-📂 Project Details
+## 📅 Daily Coding Progress
 
-### **🔹 Day 01 — Dynamic Array Sum
+\<details open> \<summary>\<b>🔥 Day 01 – Day 05 | Pointer Fundamentals\</b>\</summary>
 
-Calculate the sum of array elements using dynamically allocated memory.
+| Day | Problem                              | Solution                                         |
+| :-: | ------------------------------------ | ------------------------------------------------ |
+|  01 | Add Dynamic Array Sum Using Pointers | [View Code](dynamic_array_sum.cpp)               |
+|  02 | Update Array Using Pointer Function  | [View Code](updating_array_pointer_function.cpp) |
+|  03 | Swap Two Numbers Using Pointers      | [View Code](Swap_Two_Numbers.cpp)                |
+|  04 | Find Largest Element Using Pointers  | [View Code](Find_largest_pointer.cpp)            |
+|  05 | Find Smallest Element Using Pointers | [View Code](Find_Smallest_pointer.cpp)           |
 
-Concepts: Pointers, "new", Pointer Arithmetic.
+\</details>
 
-Time Complexity: O(n)
+\<details> \<summary>\<b>⚡ Day 06 – Day 10 | Arrays & Pointer Applications\</b>\</summary>
 
+| Day | Problem                      | Solution                                |
+| :-: | ---------------------------- | --------------------------------------- |
+|  06 | Find Second Largest Element  | [View Code](Find_Second_largest.cpp)    |
+|  07 | Reverse Array Using Pointers | [View Code](Reversal_Array_pointer.cpp) |
+|  08 | Remove Array Number          | [View Code](Remove_Array_Number.cpp)    |
+|  09 | Pointer Array Update         | [View Code](Pointer_Array_Updaate.cpp)  |
+|  10 | Array Frequency              | [View Code](Array_Frequency.cpp)        |
 
-### **🔹 Day 02 — Update Array Using Function
+\</details>
 
-Update array elements using a pointer-based function.
+\<details> \<summary>\<b>🚀 Day 11 – Day 14 | Functions & Logical Problems\</b>\</summary>
 
-Concepts: Pointer Arguments, Functions, Dereferencing.
+| Day | Problem                           | Solution                                     |
+| :-: | --------------------------------- | -------------------------------------------- |
+|  11 | Return Pointer from Function      | [View Code](Return_Pointer.cpp)              |
+|  12 | Count Positive & Negative Numbers | [View Code](Count_Positive_Negative.cpp)     |
+|  13 | Count Even & Odd Numbers          | [View Code](Count_Even_Odd.cpp)              |
+|  14 | Function Pointer Calculator       | [View Code](Function_Pointer_Calculator.cpp) |
 
-Time Complexity: O(n)
-
-
-### **🔹 Day 03 — Swap Two Numbers
-
-Swap two numbers using pointers.
-
-Concepts: Pointers, Dereferencing, Functions.
-
-Time Complexity: O(1)
-
-
-### **🔹 Day 04 — Find Largest Element
-
-Find the largest element in an array using pointers.
-
-Concepts: Pointer Arithmetic, Array Traversal.
-
-Time Complexity: O(n)
-
-
-### **🔹 Day 05 — Find Smallest Element
-
-Find the smallest element in an array using pointers.
-
-Concepts: Pointer Arithmetic, Dereferencing.
-
-Time Complexity: O(n)
-
-
-### **🔹 Day 06 — Find Second Largest Element
-
-Find the second largest element in an array using pointers.
-
-Concepts: Pointers, Conditional Statements, Array Traversal.
-
-Time Complexity: O(n)
-
-
-### **🔹 Day 07 — Reverse Array Using Pointers
-
-Reverse an array using pointer-based swapping.
-
-Concepts: Pointers, Swapping, Pointer Arithmetic.
-
-Time Complexity: O(n)
-
-
-### **🔹 Day 08 — Remove Array Element
-
-Remove a specific element from an array.
-
-Concepts: Array Manipulation, Pointers, Loops.
-
-Time Complexity: O(n)
-
-
-### **🔹 Day 09 — Pointer Array Update
-
-Update every array element by adding a given value "k", then calculate the sum of the modified array.
-
-Concepts:
-
-- Pointer Arithmetic
-- Functions with Pointer Arguments
-- Dynamic Memory Allocation ("new")
-- Memory Deallocation ("delete[]")
-
-Time Complexity: O(n)
-
-Space Complexity: O(n)
+\</details>
 
 ---
 
-## **🛠️ Tech Stack
+## 🛠️ Technologies & Concepts
 
-Tool| Purpose
-C++| Programming Language
-VS Code| Code Editor
-GCC (g++)| Compiler
-Git| Version Control
-GitHub| Project Hosting
+\<div align="center">
 
----
+\<img src="[https://skillicons.dev/icons?i=cpp,git,github,vscode](https://skillicons.dev/icons?i=cpp,git,github,vscode)" />
 
-## **📊 Progress Overview
+\</div>
 
-Completed Challenges: 09 / 09
+**Concepts Practiced:**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Challenges_Completed-9%2F9-success?style=for-the-badge" />
-</p>- [x] Day 01 — Dynamic Array Sum
-- [x] Day 02 — Update Array Using Function
-- [x] Day 03 — Swap Two Numbers
-- [x] Day 04 — Find Largest Element
-- [x] Day 05 — Find Smallest Element
-- [x] Day 06 — Find Second Largest
-- [x] Day 07 — Reverse Array
-- [x] Day 08 — Remove Array Element
-- [x] Day 09 — Pointer Array Update
+- 🔹 C++ Programming Fundamentals
+- 🔹 Arrays and Dynamic Arrays
+- 🔹 Pointers and Pointer Arithmetic
+- 🔹 Functions and Function Pointers
+- 🔹 Array Traversal and Manipulation
+- 🔹 Basic Problem Solving and Logic Building
 
 ---
 
-🎯 What I'm Learning
+## 📊 My Progress
 
-- Understanding memory addresses and pointers.
-- Mastering pointer arithmetic.
-- Working with dynamic memory allocation.
-- Passing pointers to functions.
-- Improving problem-solving skills.
-- Writing efficient and readable C++ code.
+\<div align="center">
 
----
+### 🔥 14 Days Completed
 
-## **👨‍💻 About the Author
+\<img src="[https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge&logo=github](https://img.shields.io/badge/Progress-14%2F14%20Days-00C853?style=for-the-badge\&logo=github)"/>
 
-Shiva Sinha
+`Day 01` 🟢 ━━━━━━━━━━ `Day 14`
 
-🎓 B.Tech CSE Student
+**Small steps every day lead to big achievements!**
 
-💻 Aspiring Software Developer
-
-🔗 GitHub: "@shiva-sinha1610" (https://github.com/shiva-sinha1610)
+\</div>
 
 ---
 
-<p align="center">
-  <b>Consistency > Motivation</b>
-  <br/>
-  Building skills through daily practice. 🚀
-</p>
+## 🎯 What's Next?
+
+- [ ] More C++ programming problems
+- [ ] Advanced Pointers
+- [ ] Strings and Recursion
+- [ ] Object-Oriented Programming
+- [ ] Data Structures & Algorithms
+- [ ] Problem Solving on LeetCode
+
+---
+
+\<div align="center">
+
+## 🌟 My Coding Philosophy
+
+### "Consistency beats perfection."
+
+**Learn. Code. Debug. Repeat.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=footer)"/>
+
+\</div>
